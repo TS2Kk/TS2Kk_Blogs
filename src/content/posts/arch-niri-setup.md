@@ -133,7 +133,7 @@ noctalia 主题为 `builtin=Ayu` + 社区配色 `GitHub Dark`，`mode=dark`，`s
 | 已退役的手动工具 | `~/.local/bin/niri-internal-off.py`（归档在 `My_config/niri-internal-off/`） |
 | 环境变量（GTK/Qt/Java/LO） | `~/.config/environment.d/*.conf` |
 | 壁纸 | `~/Pictures/wallhaven`（定时自动切换，内屏/外屏各自有默认图） |
-| dotfiles 备份 | GitHub `Mel-SRK/My_config` |
+| dotfiles 备份 | GitHub `TS2Kk/My_config` |
 
 ## 维护要点
 

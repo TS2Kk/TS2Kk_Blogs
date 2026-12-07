@@ -12,7 +12,7 @@ cover: terminal
 ---
 
 ## 前言
-Nvim与Tmux在github上已有很多成熟的配置方案，本方案以较小的配置量来简单的配置Nvim与Tmux。我的配置文件`https://github.com/Mel-SRK/My_config` README 涵盖安装
+Nvim与Tmux在github上已有很多成熟的配置方案，本方案以较小的配置量来简单的配置Nvim与Tmux。我的配置文件`https://github.com/TS2Kk/My_config` README 涵盖安装
 ## 预览
 
 <img src="../../images/posts/nvim-preview.png" alt="Neovim 与 Tmux 终端配置预览" width="1427" height="847" loading="lazy" decoding="async">

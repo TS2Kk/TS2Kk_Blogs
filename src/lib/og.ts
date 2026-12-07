@@ -144,7 +144,7 @@ export async function renderPostOgPng(input: PostOgInput): Promise<Uint8Array<Ar
     (input.category === 'Write-ups' ? 'CTF' : 'SYS');
 
   const svg = `<svg width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" xmlns="http://www.w3.org/2000/svg">
-  ${baseFrame(slabCode, '@Mel-SRK')}
+  ${baseFrame(slabCode, '@TS2Kk')}
   <text x="72" y="88" font-family="${FONT_SANS}"><tspan fill="#efeae0" font-size="24" font-weight="700">TS2Kk</tspan><tspan fill="#7f7a70" font-size="20" font-weight="400"> · Blog</tspan></text>
   <rect x="72" y="116" width="${badgeWidth}" height="32" rx="4" fill="#1b1a18" stroke="#3d3b35" stroke-width="1.2"/>
   <text x="${72 + badgeWidth / 2}" y="138" text-anchor="middle" fill="#bcc7f8" font-family="${FONT_SANS}" font-size="16" font-weight="600">${escapeXml(badgeText)}</text>
@@ -165,7 +165,7 @@ export async function renderSiteOgPng(input: {
   summary: string;
 }): Promise<Uint8Array<ArrayBuffer>> {
   const svg = `<svg width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" xmlns="http://www.w3.org/2000/svg">
-  ${baseFrame('BLOG', 'github.com/Mel-SRK')}
+  ${baseFrame('BLOG', 'github.com/TS2Kk')}
   <text x="72" y="106" fill="#bcc7f8" font-family="${FONT_MONO}" font-size="18" letter-spacing="1.5">TECHNICAL NOTES &amp; CTF WRITE-UPS</text>
   <text x="72" y="256" fill="#efeae0" font-family="${FONT_SANS}" font-size="96" font-weight="800" letter-spacing="-2">${escapeXml(input.title)}</text>
   <text x="72" y="328" fill="#a6a095" font-family="${FONT_SANS}" font-size="30" font-weight="500">${escapeXml(input.bio)}</text>

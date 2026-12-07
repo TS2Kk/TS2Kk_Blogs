@@ -4,8 +4,8 @@ export const siteProfile = {
   avatar: 'images/ts2kk-avatar.webp',
   bio: '二进制漏洞利用 · 逆向工程 · Linux',
   email: 'TS2Kk@outlook.com',
-  githubHandle: 'Mel-SRK',
-  githubUrl: 'https://github.com/Mel-SRK',
+  githubHandle: 'TS2Kk',
+  githubUrl: 'https://github.com/TS2Kk',
 };
 export const siteDescription = 'TS2Kk 的技术博客，收录技术文章和 CTF 题解。';
 

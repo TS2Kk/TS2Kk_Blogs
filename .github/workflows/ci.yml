@@ -33,7 +33,7 @@ jobs:
           npm run verify
       - name: Build and verify GitHub Pages subpath output
         env:
-          SITE_URL: https://mel-srk.github.io/TS2Kk_Blogs/
+          SITE_URL: https://ts2kk.github.io/TS2Kk_Blogs/
           BASE_PATH: /TS2Kk_Blogs
         run: |
           npm run build

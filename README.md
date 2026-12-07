@@ -2,15 +2,15 @@
 
 TS2Kk 的中文技术博客，记录二进制安全、逆向工程、Linux 底层原理与工具开发，也收录参加 CTF 时写下的题解。
 
-[在线阅读](https://mel-srk.github.io/TS2Kk_Blogs/) · [文章归档](https://mel-srk.github.io/TS2Kk_Blogs/posts/) · [关于作者](https://mel-srk.github.io/TS2Kk_Blogs/about/) · [RSS 订阅](https://mel-srk.github.io/TS2Kk_Blogs/rss.xml) · [Sitemap](https://mel-srk.github.io/TS2Kk_Blogs/sitemap.xml)
+[在线阅读](https://ts2kk.github.io/TS2Kk_Blogs/) · [文章归档](https://ts2kk.github.io/TS2Kk_Blogs/posts/) · [关于作者](https://ts2kk.github.io/TS2Kk_Blogs/about/) · [RSS 订阅](https://ts2kk.github.io/TS2Kk_Blogs/rss.xml) · [Sitemap](https://ts2kk.github.io/TS2Kk_Blogs/sitemap.xml)
 
-[![TS2Kk Blog 首页，哑光炭黑纸面、克莱因钴蓝大卫石雕与刊物排版](docs/screenshots/home.webp)](https://mel-srk.github.io/TS2Kk_Blogs/)
+[![TS2Kk Blog 首页，哑光炭黑纸面、克莱因钴蓝大卫石雕与刊物排版](docs/screenshots/home.webp)](https://ts2kk.github.io/TS2Kk_Blogs/)
 
 ## 精选文章
 
-- [沙箱机制详解（Linux）](https://mel-srk.github.io/TS2Kk_Blogs/posts/linux-sandbox-seccomp/) — 系统梳理 Linux 沙箱栈（seccomp BPF、capabilities、namespaces、Landlock 与 LSM）的原理、绕过边界与审计实测。
-- [神舟2026 epitaph Writeup](https://mel-srk.github.io/TS2Kk_Blogs/posts/ctf-reverse-shen-zhou2026-epitaph/) — 字节码虚拟机逆向分析、Unicorn 对拍与 Z3 约束求解记录。
-- [SDB 调试器开发笔记](https://mel-srk.github.io/TS2Kk_Blogs/posts/sdb-debugger/) — 从 `ptrace` 与软件断点讲起，用 C 实现一个 x86_64 Linux 调试器。
+- [沙箱机制详解（Linux）](https://ts2kk.github.io/TS2Kk_Blogs/posts/linux-sandbox-seccomp/) — 系统梳理 Linux 沙箱栈（seccomp BPF、capabilities、namespaces、Landlock 与 LSM）的原理、绕过边界与审计实测。
+- [神舟2026 epitaph Writeup](https://ts2kk.github.io/TS2Kk_Blogs/posts/ctf-reverse-shen-zhou2026-epitaph/) — 字节码虚拟机逆向分析、Unicorn 对拍与 Z3 约束求解记录。
+- [SDB 调试器开发笔记](https://ts2kk.github.io/TS2Kk_Blogs/posts/sdb-debugger/) — 从 `ptrace` 与软件断点讲起，用 C 实现一个 x86_64 Linux 调试器。
 
 ## 站点设计
 
@@ -50,7 +50,7 @@ TS2Kk 的中文技术博客，记录二进制安全、逆向工程、Linux 底�
 项目使用 [Astro](https://astro.build/) 将 Markdown 编译为纯静态页面，建议使用与部署工作流一致的 **Node.js 24**。
 
 ```sh
-git clone https://github.com/Mel-SRK/TS2Kk_Blogs.git
+git clone https://github.com/TS2Kk/TS2Kk_Blogs.git
 cd TS2Kk_Blogs
 npm ci
 npm run dev
@@ -88,11 +88,11 @@ tags: [Linux, 调试]
 
 ## 发布到 GitHub Pages
 
-推送到 `main` 分支后，[部署工作流](.github/workflows/deploy.yml) 会自动安装依赖、运行 `npm run check` 与 `npm run build`（自动注入 Pages 子路径），并将 `dist/` 发布到 GitHub Pages；也可以在 [Actions](https://github.com/Mel-SRK/TS2Kk_Blogs/actions/workflows/deploy.yml) 手动触发。
+推送到 `main` 分支后，[部署工作流](.github/workflows/deploy.yml) 会自动安装依赖、运行 `npm run check` 与 `npm run build`（自动注入 Pages 子路径），并将 `dist/` 发布到 GitHub Pages；也可以在 [Actions](https://github.com/TS2Kk/TS2Kk_Blogs/actions/workflows/deploy.yml) 手动触发。
 
 在自己的仓库部署时，前往 **Settings → Pages → Build and deployment**，将 **Source** 设为 **GitHub Actions**。需要在本地检查 GitHub Pages 项目子路径时，可运行：
 
 ```sh
-SITE_URL=https://mel-srk.github.io/TS2Kk_Blogs/ npm run build
-SITE_URL=https://mel-srk.github.io/TS2Kk_Blogs/ npm run preview
+SITE_URL=https://ts2kk.github.io/TS2Kk_Blogs/ npm run build
+SITE_URL=https://ts2kk.github.io/TS2Kk_Blogs/ npm run preview
 ```
