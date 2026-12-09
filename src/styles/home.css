@@ -597,13 +597,16 @@
   display: inline-flex;
   align-items: center;
   gap: .4rem;
+  padding-block-end: .08em;
   color: var(--text);
-  text-decoration: underline;
-  text-underline-offset: .3em;
+  line-height: 1.4;
+  text-decoration: none;
+  border-block-end: 1px solid color-mix(in srgb, var(--text) 42%, var(--bg));
 }
 
 .lead-action a:is(:hover, :focus-visible) {
   color: var(--accent);
+  border-block-end-color: var(--accent);
 }
 
 /* Recent Feed */

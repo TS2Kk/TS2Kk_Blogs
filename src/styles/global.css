@@ -323,7 +323,7 @@ button, input, select {
 }
 
 a.animated-underline {
-  text-decoration-color: color-mix(in srgb, currentColor 42%, transparent);
+  text-decoration-color: color-mix(in srgb, currentColor 42%, var(--bg));
 }
 
 a.animated-underline:is(:hover, :focus-visible) {
